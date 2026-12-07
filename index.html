@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Profile generator</title>
+    <link rel="stylesheet" href="style.css"/>
+  </head>
+  <body>
+    
+    <h1>Enter details to generate a profile card</h1>
+   <div class="form">
+      <div>
+        <label for="name">Name : </label>
+        <input type="text" id="name" placeholder="e.g James Bond" required/>
+      </div>
+      
+      <div>
+        <label for="age">Age : </label>
+        <input type="number" id="age" placeholder="e.g 45" required/>
+      </div>
+
+      <div class="radio">
+        <p>Pick A gender: </p>
+        <input type="radio" name="gender" id="male" value="male" required/>
+        <label for="male">Male</label>
+
+        <input type="radio" name="gender" id="female" value="female" required/>
+        <label for="female">Female</label>
+      </div>
+
+      <div>
+        <label for="phone-number">Phone Number:</label>
+        <input type="number" id="phone-number" required placeholder="e.g 07010203040"/>
+      </div>
+
+      <div class="upload">
+        <label for="image">Upload an Image</label>
+        <input type="file" id="image" />
+      </div>
+
+      <button type="submit" id="button-id">Generate Profile Card</button>
+      
+   </div>
+    <article>
+      <div>  
+      <h2>Name: Unknown</h2>
+      <p>Age: Unknown</p>
+      <p>Gender: Unkown</p>
+      <p>Contact: Nill</p>
+      </div>
+      <img src="https://imgs.search.brave.com/33hbzvEjqe62UGAsPdNjaLl2Z6HfTXBlS_IAqRVVbb8/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWcu/bWFnbmlmaWMuY29t/L3ByZW1pdW0tdmVj/dG9yL3ZlY3Rvci1m/bGF0LWlsbHVzdHJh/dGlvbi1ncmF5c2Nh/bGUtYXZhdGFyLXVz/ZXItcHJvZmlsZS1w/ZXJzb24taWNvbi1n/ZW5kZXItbmV1dHJh/bC1zaWxob3VldHRl/XzcxOTQzMi0zNTEy/LmpwZz9zZW10PWFp/c19oeWJyaWQmdz03/NDAmcT04MA" alt="Image Placeholder" />
+    </article>
+    <script src="node.js"></script>
+  </body>
+</html>

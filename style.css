@@ -1,0 +1,94 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body{
+  padding: 20px;
+  background-color: aquamarine;
+}
+
+h1{
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.form{
+  background-color:white;
+  padding: 20px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 500px;
+  width: 90%;
+  margin: 0 auto;
+  border-radius: 15px;
+}
+
+label{
+  font-weight: 600;
+}
+
+input{
+  height: 35px;
+  width: 100%;
+  padding: 0 6px;
+  border-radius: 10px;
+  border: 1px solid black;
+  font-size: 1.1rem;
+}
+.form > div{
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.radio input{
+  width: 15px;
+}
+
+.form .radio{
+  flex-direction: row;
+  align-items: center;
+}
+
+.upload input{
+  border: 0;
+}
+
+button{
+  height: 40px;
+  border: 0;
+  background-color: gold;
+  font-size:1.1rem ;
+}
+
+article{
+  display: flex;
+  width: 90%;
+  max-width: 500px;
+  margin: 0 auto;
+  align-items: center;
+  background-color: white;
+  border-radius: 20px;
+  padding: 0 20px;
+}
+
+article div{
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: black;
+}
+
+article img{
+  border-radius: 50%;
+  width: 50%;
+  scale: 0.5;
+}
+article{
+    display: none;
+}
